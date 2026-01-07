@@ -1,5 +1,5 @@
 output "vpc_id" {
-  value = var.vpc_id.id
+  value = module.vpc.vpc_id
 }
 output "private_subnets" {
     value = module.vpc.private_subnets

@@ -10,7 +10,7 @@ env:
   AWS_ACCOUNT_ID: 295655331805
   ECR_BACKEND_REPO: voting-backend
   ECR_FRONTEND_REPO: voting-frontend
-  CLUSTER_NAME: voting-eks
+  CLUSTER_NAME: voting-cluster
 
 jobs:
   deploy:
