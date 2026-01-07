@@ -32,7 +32,7 @@ module "eks" {
 module "iam" {
   source = "../../modules/iam"
 
-  github_repo = "maheshkhatana1/voting-app"
+  github_repo = "maheshkhatana1/Votting_App"
 }
 
 
@@ -48,7 +48,7 @@ module "ecr" {
 
   tags = {
     Environment = "dev"
-    Project     = "voting-app"
+    Project     = "Votting-App"
   }
 }
 
