@@ -13,7 +13,7 @@ RUN npm ci --only=production
 # Copy application source
 COPY . .
 
-# Expose backend port
+# Expose backend port dd
 EXPOSE 3000
 
 # Run the app
