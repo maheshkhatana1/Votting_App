@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 
 const options = ["cpp", "python", "node", "java"];
 
+//add function app
 function App() {
   const [votes, setVotes] = useState({});
 
