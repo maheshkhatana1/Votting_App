@@ -3,6 +3,7 @@ import React, { useEffect, useState } from "react";
 const options = ["cpp", "python", "node", "java"];
 
 //add function app
+//add eks role
 function App() {
   const [votes, setVotes] = useState({});
 
